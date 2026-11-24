@@ -2,10 +2,10 @@ import Image from "next/image";
 
 export default function MyStory() {
   return (
-    <section className="pt-16 pb-0 sm:pt-20 sm:pb-0 lg:pt-24 lg:pb-0">
-      <div className="mx-auto grid max-w-7xl items-start gap-10 px-5 sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:px-10">
+    <section className="pt-16 pb-10 sm:pt-20 lg:pt-24">
+      <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16 lg:px-10">
 
-        {/* LEFT - STORY HEADING AND IMAGE */}
+        {/* LEFT - HEADING & TWO IMAGES */}
         <div>
           <span className="text-sm font-bold uppercase tracking-[2px] text-[#7900D8]">
             My Journey
@@ -18,21 +18,47 @@ export default function MyStory() {
             </span>
           </h2>
 
-          {/* Profile Image */}
-          <div className="relative mt-8 max-w-[430px]">
-            <div className="absolute -left-3 -top-3 h-full w-full rounded-[26px] border-2 border-purple-200" />
+          {/* IMAGE COLLAGE */}
+          <div className="relative mt-10 mx-auto max-w-[480px]">
 
-            <div className="relative overflow-hidden rounded-[26px] bg-[#EEE5FA] p-3 shadow-lg shadow-purple-100">
-              <div className="relative aspect-[4/4.2] overflow-hidden rounded-[20px] bg-[#E7D7FA]">
+            {/* Background Decorative Shape */}
+            <div className="absolute left-0 top-5 h-[85%] w-[80%] rounded-[30px] border-2 border-purple-200" />
+
+            {/* Main Image */}
+            <div className="relative z-10 w-[78%] overflow-hidden rounded-[26px] border-[10px] border-[#EEE5FA] shadow-xl shadow-purple-100">
+              <div className="relative aspect-[3/4]">
                 <Image
-                  src="/images/profile.png"
-                  alt="Vishnu Gurjar - My Story"
+                  src="/images/20261124_172654 (1).jpg"
+                  alt="Vishnu Gurjar"
                   fill
-                  sizes="(max-width: 768px) 90vw, 430px"
-                  className="object-cover"
+                  sizes="(max-width: 768px) 80vw, 350px"
+                  className="object-cover object-top"
                 />
               </div>
             </div>
+
+            {/* Second Image */}
+            <div className="absolute bottom-[-25px] right-0 z-20 w-[48%] overflow-hidden rounded-[22px] border-[8px] border-white shadow-2xl shadow-purple-200">
+              <div className="relative aspect-[4/5]">
+                <Image
+                  src="/images/IMG_0101_072646 (1).JPG"
+                  alt="Vishnu Gurjar - Creative Journey"
+                  fill
+                  sizes="(max-width: 768px) 45vw, 220px"
+                  className="object-cover object-center"
+                />
+              </div>
+            </div>
+
+            {/* Decorative Circle */}
+            <div className="absolute -right-2 -top-5 z-0 h-16 w-16 rounded-full bg-purple-100" />
+
+            {/* Experience Badge */}
+            {/* <div className="absolute bottom-4 left-[55%] z-30 rounded-2xl bg-[#7900D8] px-4 py-3 text-white shadow-lg">
+              <p className="text-xl font-bold">Creative</p>
+              <p className="text-xs font-medium">Designer & Developer</p>
+            </div> */}
+
           </div>
         </div>
 

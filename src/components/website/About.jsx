@@ -32,7 +32,7 @@ export default function About() {
             <div className="relative rounded-[26px] bg-[#EEE5FA] p-4">
               <div className="relative aspect-[4/4.2] overflow-hidden rounded-[20px] bg-[#E7D7FA]">
                 <Image
-                  src="/images/profile.png"
+                  src="/images/image.jpeg"
                   alt="Vishnu Gurjar - Creative Designer and Developer"
                   fill
                   sizes="(max-width: 768px) 90vw, 370px"
