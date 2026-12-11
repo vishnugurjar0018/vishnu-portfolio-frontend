@@ -5,8 +5,12 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X } from "lucide-react";
-import { FaWhatsapp, FaInstagram, FaLinkedinIn } from "react-icons/fa";
+import { Menu, X, ArrowUpRight } from "lucide-react";
+import {
+  FaWhatsapp,
+  FaInstagram,
+  FaLinkedinIn,
+} from "react-icons/fa";
 
 const navLinks = [
   { name: "Home", href: "/home" },
@@ -40,89 +44,115 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-purple-100/70 bg-white/95 backdrop-blur-xl">
-      <div className="mx-auto flex h-[82px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
+    <header className="sticky top-0 z-50 w-full px-3 pt-3 sm:px-5">
 
-        {/* LOGO */}
-        <Link
-          href="/home"
-          onClick={() => setMenuOpen(false)}
-          className="group relative flex h-14 w-32 shrink-0 items-center sm:w-36"
-        >
-          <Image
-            src="/images/Logo.png"
-            alt="VK Creations Logo"
-            fill
-            priority
-            sizes="144px"
-            className="object-contain object-left transition duration-300 group-hover:scale-105"
-          />
-        </Link>
+      <div className="relative mx-auto max-w-7xl">
 
-        {/* DESKTOP NAVIGATION */}
-        <nav className="hidden items-center gap-9 md:flex">
-          {navLinks.map((link) => {
-            const isActive = pathname === link.href;
+        {/* GLASS HEADER */}
+        <div className="relative flex min-h-[86px] items-center justify-between rounded-2xl border border-white/80 bg-white/65 px-4 shadow-[0_8px_40px_rgba(121,0,216,0.08)] backdrop-blur-2xl sm:px-6">
 
-            return (
-              <Link
-                key={link.name}
-                href={link.href}
-                className={`group relative py-2 text-base font-semibold transition-colors ${
-                  isActive
-                    ? "text-[#7900D8]"
-                    : "text-gray-600 hover:text-[#7900D8]"
-                }`}
-              >
-                {link.name}
+          {/* PURPLE GLOW */}
+          <div className="pointer-events-none absolute -left-5 top-0 h-24 w-36 rounded-full bg-purple-300/20 blur-3xl" />
+          <div className="pointer-events-none absolute -right-5 bottom-0 h-24 w-36 rounded-full bg-fuchsia-200/20 blur-3xl" />
 
-                <span
-                  className={`absolute -bottom-1 left-0 h-[2px] rounded-full bg-[#7900D8] transition-all duration-300 ${
-                    isActive ? "w-full" : "w-0 group-hover:w-full"
+          {/* LOGO */}
+          <Link
+            href="/home"
+            onClick={() => setMenuOpen(false)}
+            className="group relative z-10 flex h-[74px] w-40 shrink-0 items-center sm:w-48 lg:w-52"
+          >
+            <Image
+              src="/images/Cre8ive.png"
+              alt="Cre8ive Coders Logo"
+              fill
+              priority
+              sizes="208px"
+              className="object-contain object-left transition duration-300 group-hover:scale-105"
+            />
+          </Link>
+
+          {/* DESKTOP NAVIGATION */}
+          <nav className="hidden items-center gap-1 rounded-full border border-white/80 bg-white/55 p-1.5 shadow-[0_3px_15px_rgba(121,0,216,0.05)] backdrop-blur-xl md:flex">
+
+            {navLinks.map((link) => {
+              const isActive = pathname === link.href;
+
+              return (
+                <Link
+                  key={link.name}
+                  href={link.href}
+                  className={`relative rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-300 ${
+                    isActive
+                      ? "bg-[#7900D8] text-white shadow-lg shadow-purple-300/40"
+                      : "text-gray-600 hover:bg-white/90 hover:text-[#7900D8]"
                   }`}
-                />
-              </Link>
-            );
-          })}
-        </nav>
+                >
+                  {link.name}
+                </Link>
+              );
+            })}
+          </nav>
 
-        {/* DESKTOP SOCIAL ICONS */}
-        <div className="hidden items-center gap-3 md:flex">
-          {socialLinks.map((social) => {
-            const Icon = social.icon;
+          {/* RIGHT SECTION */}
+          <div className="hidden items-center gap-3 md:flex">
 
-            return (
-              <a
-                key={social.name}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={social.name}
-                title={social.name}
-                className="group flex h-11 w-11 items-center justify-center rounded-full border border-purple-100 bg-[#7900D8] text-white shadow-md shadow-purple-100 transition duration-300 hover:-translate-y-1 hover:bg-[#6500B5] hover:shadow-lg hover:shadow-purple-200"
-              >
-                <Icon className="text-xl transition-transform duration-300 group-hover:scale-110" />
-              </a>
-            );
-          })}
+            {/* SOCIAL ICONS */}
+            <div className="flex items-center gap-2">
+              {socialLinks.map((social) => {
+                const Icon = social.icon;
+
+                return (
+                  <a
+                    key={social.name}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={social.name}
+                    title={social.name}
+                    className="group flex h-10 w-10 items-center justify-center rounded-full border border-white bg-white/60 text-[#7900D8] shadow-sm backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#7900D8] hover:bg-[#7900D8] hover:text-white hover:shadow-lg hover:shadow-purple-200"
+                  >
+                    <Icon className="text-base transition-transform duration-300 group-hover:scale-110" />
+                  </a>
+                );
+              })}
+            </div>
+
+            {/* CTA BUTTON */}
+            <Link
+              href="/contact"
+              className="group relative flex items-center gap-2 overflow-hidden rounded-full border border-purple-400/30 bg-gradient-to-r from-[#7900D8] to-[#A020F0] px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-purple-300/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-purple-300/50"
+            >
+              <span className="relative z-10">Let's Talk</span>
+              <ArrowUpRight
+                size={17}
+                className="relative z-10 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+              />
+              <span className="absolute inset-0 translate-x-[-100%] bg-white/20 transition-transform duration-500 group-hover:translate-x-0" />
+            </Link>
+          </div>
+
+          {/* MOBILE MENU BUTTON */}
+          <button
+            type="button"
+            onClick={() => setMenuOpen(!menuOpen)}
+            className="relative z-10 flex h-11 w-11 items-center justify-center rounded-xl border border-white bg-white/70 text-[#7900D8] shadow-sm backdrop-blur-xl transition-all hover:bg-[#7900D8] hover:text-white md:hidden"
+            aria-label="Toggle navigation menu"
+            aria-expanded={menuOpen}
+          >
+            {menuOpen ? <X size={23} /> : <Menu size={23} />}
+          </button>
         </div>
 
-        {/* MOBILE MENU BUTTON */}
-        <button
-          type="button"
-          onClick={() => setMenuOpen(!menuOpen)}
-          className="flex h-11 w-11 items-center justify-center rounded-xl border border-purple-100 bg-[#FAF7FF] text-[#7900D8] transition hover:bg-purple-100 md:hidden"
-          aria-label="Toggle navigation menu"
-          aria-expanded={menuOpen}
+        {/* MOBILE MENU */}
+        <div
+          className={`absolute left-0 right-0 top-[96px] overflow-hidden rounded-2xl border border-white/90 bg-white/85 shadow-xl shadow-purple-200/30 backdrop-blur-2xl transition-all duration-300 md:hidden ${
+            menuOpen
+              ? "visible translate-y-0 opacity-100"
+              : "invisible -translate-y-3 opacity-0"
+          }`}
         >
-          {menuOpen ? <X size={23} /> : <Menu size={23} />}
-        </button>
-      </div>
+          <nav className="flex flex-col gap-1 p-3">
 
-      {/* MOBILE NAVIGATION */}
-      {menuOpen && (
-        <div className="border-t border-purple-100 bg-white px-5 py-5 shadow-lg md:hidden">
-          <nav className="mx-auto flex max-w-7xl flex-col gap-1">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
 
@@ -131,19 +161,30 @@ export default function Header() {
                   key={link.name}
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
-                  className={`rounded-xl px-4 py-3.5 text-base font-semibold transition ${
+                  className={`flex items-center justify-between rounded-xl px-4 py-3.5 text-sm font-semibold transition-all ${
                     isActive
-                      ? "bg-[#F5EAFF] text-[#7900D8]"
-                      : "text-gray-700 hover:bg-[#F5EAFF] hover:text-[#7900D8]"
+                      ? "bg-gradient-to-r from-[#7900D8] to-[#A020F0] text-white shadow-md shadow-purple-200"
+                      : "text-gray-700 hover:bg-purple-50 hover:text-[#7900D8]"
                   }`}
                 >
                   {link.name}
+                  {isActive && <ArrowUpRight size={17} />}
                 </Link>
               );
             })}
 
+            {/* MOBILE CTA */}
+            <Link
+              href="/contact"
+              onClick={() => setMenuOpen(false)}
+              className="mt-2 flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#7900D8] to-[#A020F0] py-3.5 font-semibold text-white shadow-lg shadow-purple-200"
+            >
+              Let's Work Together
+              <ArrowUpRight size={18} />
+            </Link>
+
             {/* MOBILE SOCIAL ICONS */}
-            <div className="mt-5 flex items-center justify-center gap-4 border-t border-purple-100 pt-5">
+            <div className="mt-2 flex items-center justify-center gap-4 border-t border-purple-100/80 pt-4">
               {socialLinks.map((social) => {
                 const Icon = social.icon;
 
@@ -155,16 +196,16 @@ export default function Header() {
                     rel="noopener noreferrer"
                     aria-label={social.name}
                     onClick={() => setMenuOpen(false)}
-                    className="flex h-12 w-12 items-center justify-center rounded-full bg-[#7900D8] text-white shadow-md shadow-purple-100 transition hover:-translate-y-1 hover:bg-[#6500B5]"
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-white bg-white/70 text-[#7900D8] shadow-sm transition-all hover:bg-[#7900D8] hover:text-white"
                   >
-                    <Icon className="text-xl" />
+                    <Icon className="text-lg" />
                   </a>
                 );
               })}
             </div>
           </nav>
         </div>
-      )}
+      </div>
     </header>
   );
 }
