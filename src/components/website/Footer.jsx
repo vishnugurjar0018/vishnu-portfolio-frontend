@@ -221,7 +221,7 @@ export default function Footer() {
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-[#E9DFF2] pt-7 text-center sm:flex-row">
 
           <p className="text-sm text-gray-500 sm:text-[15px]">
-            © {new Date().getFullYear()} VK Creations. All rights reserved.
+            © {new Date().getFullYear()} Cre8ive Coders. All rights reserved.
           </p>
 
           <p className="flex items-center gap-1.5 text-sm text-gray-500 sm:text-[15px]">
