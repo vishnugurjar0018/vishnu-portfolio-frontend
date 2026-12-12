@@ -28,7 +28,7 @@ export default function MyStory() {
             <div className="relative z-10 w-[78%] overflow-hidden rounded-[26px] border-[10px] border-[#EEE5FA] shadow-xl shadow-purple-100">
               <div className="relative aspect-[3/4]">
                 <Image
-                  src="/images/20261124_172654 (1).jpg"
+                  src="/images/20261124_172654 (1).webp"
                   alt="Vishnu Gurjar"
                   fill
                   sizes="(max-width: 768px) 80vw, 350px"
@@ -41,7 +41,7 @@ export default function MyStory() {
             <div className="absolute bottom-[-25px] right-0 z-20 w-[48%] overflow-hidden rounded-[22px] border-[8px] border-white shadow-2xl shadow-purple-200">
               <div className="relative aspect-[4/5]">
                 <Image
-                  src="/images/IMG_0101_072646 (1).JPG"
+                  src="/images/IMG_0101_072646 (1).webp"
                   alt="Vishnu Gurjar - Creative Journey"
                   fill
                   sizes="(max-width: 768px) 45vw, 220px"
