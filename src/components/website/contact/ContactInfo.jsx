@@ -3,8 +3,8 @@ const contactDetails = [
   {
     icon: "✉️",
     title: "Email Address",
-    value: "vishnugurjar0018@gmail.com",
-    link: "mailto:vishnugurjar0018@gmail.com",
+    value: "cre8ivecoders@gmail.com",
+    link: "mailto:cre8ivecoders@gmail.com",
     color: "bg-purple-100",
   },
   {

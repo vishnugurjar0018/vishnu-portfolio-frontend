@@ -2,8 +2,8 @@
 const socialLinks = [
   {
     name: "Instagram",
-    username: "@vkcreations018",
-    url: "https://instagram.com/vkcreations018",
+    username: "@cre8ive.coders",
+    url: "https://instagram.com/cre8ive.coders",
     icon: "◎",
     color: "group-hover:bg-pink-100 group-hover:text-pink-600",
   },
