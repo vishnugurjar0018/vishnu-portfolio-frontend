@@ -12,7 +12,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "VK Creations | Vishnu Gurjar",
+  title: "Cre8ive Coders | Vishnu Gurjar",
   description:
     "Explore the creative portfolio of Vishnu Gurjar — Graphic Designer and Full Stack Developer. Discover creative designs and modern web experiences.",
 };
