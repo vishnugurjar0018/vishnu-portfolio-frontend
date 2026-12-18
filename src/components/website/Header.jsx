@@ -65,12 +65,12 @@ export default function Header() {
             className="group relative z-10 flex h-[65px] w-36 shrink-0 items-center sm:h-[74px] sm:w-48 lg:w-52"
           >
             <Image
-              src="/images/White logo.png"
+              src="/images/Cre8ive2.png"
               alt="Cre8ive Coders - Graphic Design and Web Development Agency"
               fill
               priority
               sizes="208px"
-              className="object-contain object-left brightness-0 transition duration-300 group-hover:scale-105"
+              className="object-contain object-left  transition duration-300 group-hover:scale-105"
             />
           </Link>
 
