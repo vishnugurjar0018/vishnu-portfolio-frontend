@@ -50,7 +50,7 @@ const quickLinks = [
 const socialLinks = [
   {
     name: "Instagram",
-    href: "https://instagram.com/vkcreations018",
+    href: "https://instagram.com/cre8ive.coders",
     icon: InstagramIcon,
   },
   {
