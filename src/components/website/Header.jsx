@@ -13,7 +13,7 @@ import {
 } from "react-icons/fa";
 
 const navLinks = [
-  { name: "Home", href: "/home" },
+  { name: "Home", href: "/" },
   { name: "About Me", href: "/about" },
   { name: "Portfolio", href: "/portfolio" },
   { name: "Contact", href: "/contact" },
