@@ -1,53 +1,52 @@
 
-"use client";
+import PortfolioPageClient from "./PortfolioPageClient";
 
-import { useState } from "react";
+export const metadata = {
+  title: "Graphic Design & Web Development Portfolio | CRE8IVE CODERS",
 
-import PortfolioHero from "@/components/website/portfolio/PortfolioHero";
-import PortfolioFilter from "@/components/website/portfolio/PortfolioFilter";
-import PortfolioGrid from "@/components/website/portfolio/PortfolioGrid";
-import PortfolioCTA from "@/components/website/portfolio/PortfolioCTA";
+  description:
+    "Explore the portfolio of CRE8IVE CODERS by Vishnu Gurjar, featuring graphic design, logo design, branding, UI/UX and modern website development projects in Jaipur.",
+
+  keywords: [
+    "Graphic Design Portfolio",
+    "Web Development Portfolio",
+    "Graphic Designer Portfolio Jaipur",
+    "Website Developer Portfolio Jaipur",
+    "Vishnu Gurjar Portfolio",
+    "CRE8IVE CODERS Portfolio",
+    "Logo Design Portfolio",
+    "Brand Identity Design Portfolio",
+    "UI UX Design Portfolio",
+    "Website Design Projects",
+    "Next.js Website Projects",
+    "React.js Projects",
+    "MERN Stack Projects",
+    "Full Stack Developer Portfolio",
+    "Creative Design Projects",
+    "E Commerce Website Development",
+    "Custom Website Development"
+  ],
+
+  alternates: {
+    canonical: "/portfolio",
+  },
+
+  openGraph: {
+    title: "Graphic Design & Web Development Portfolio | CRE8IVE CODERS",
+    description:
+      "Explore creative graphic design, branding, UI/UX and web development projects by CRE8IVE CODERS.",
+    url: "https://cre8ivecoders.in/portfolio",
+    siteName: "CRE8IVE CODERS",
+    locale: "en_IN",
+    type: "website",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 export default function PortfolioPage() {
-  const [activeFilter, setActiveFilter] = useState("all");
-
-  return (
-    <main className="overflow-hidden bg-[#FCFAFF] text-[#171321]">
-
-      {/* PORTFOLIO HERO */}
-      <PortfolioHero />
-
-      {/* PROJECT FILTER AND GRID */}
-      <section className="pt-12 sm:pt-14 lg:pt-16">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-
-          <div className="mb-8 text-center">
-            <span className="text-sm font-bold uppercase tracking-[2px] text-[#7900D8]">
-              My Work
-            </span>
-
-            <h2 className="mt-3 text-[clamp(30px,3.5vw,44px)] font-bold">
-              Explore My <span className="text-[#7900D8]">Projects.</span>
-            </h2>
-
-            <p className="mt-3 text-base leading-7 text-gray-600 sm:text-lg">
-              A collection of creative designs and digital experiences.
-            </p>
-          </div>
-
-          <PortfolioFilter
-            activeFilter={activeFilter}
-            onFilterChange={setActiveFilter}
-          />
-
-        </div>
-      </section>
-
-      <PortfolioGrid activeFilter={activeFilter} />
-
-      {/* CONTACT CTA */}
-      <PortfolioCTA />
-
-    </main>
-  );
+  return <PortfolioPageClient />;
 }

@@ -3,31 +3,77 @@ import Header from "@/components/website/Header";
 import Footer from "@/components/website/Footer";
 
 export const metadata = {
-  title: "Vishnu Gurjar | Creative Designer & Developer",
+  metadataBase: new URL("https://cre8ivecoders.in"),
+
+  title: {
+    default:
+      "Creative Designer & Full Stack Developer in Jaipur | CRE8IVE CODERS",
+    template: "%s | CRE8IVE CODERS",
+  },
+
   description:
-    "Explore my portfolio, creative designs and web development projects.",
+    "CRE8IVE CODERS by Vishnu Gurjar offers professional graphic design, brand identity, UI/UX design and full stack web development services in Jaipur, Rajasthan.",
+
   keywords: [
-    "Vishnu Gurjar",
-    "VK Creations",
-    "Graphic Designer",
+    "CRE8IVE CODERS",
+    "Graphic Designer in Jaipur",
+    "Web Developer in Jaipur",
+    "Website Development Jaipur",
+    "Graphic Design Services Jaipur",
+    "Brand Identity Design",
+    "UI UX Designer Jaipur",
     "Full Stack Developer",
-    "Web Developer",
-    "Portfolio",
+    "Vishnu Gurjar",
+    "Freelance Graphic Designer in Jaipur",
+    "Freelance Website Designer in Jaipur",
+    "Website Developer in jaipur",
+    "Website Developer in durgapura jaipur",
+    "E Commerce Website Developer in jaipur",
+    "E Commerce Website Developer",
+    "Next.js Developer",
+    "MERN Stack Developer",
+    "Custom Website Development",
+    "Business Website Development",
+    "Website Development Services in Jaipur",
+    "Portfolio Website Development",
+    "MERN Stack Developer",
+
   ],
+
+  authors: [{ name: "Vishnu Gurjar" }],
+
+  creator: "Vishnu Gurjar",
+
+  alternates: {
+    canonical: "/",
+  },
+
+  openGraph: {
+    title:
+      "Creative Designer & Full Stack Developer in Jaipur | CRE8IVE CODERS",
+    description:
+      "Creative design, branding and modern web development services by CRE8IVE CODERS, Jaipur.",
+    url: "https://cre8ivecoders.in/",
+    siteName: "CRE8IVE CODERS",
+    locale: "en_IN",
+    type: "website",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function WebsiteLayout({ children }) {
   return (
     <div className="flex min-h-screen flex-col bg-white text-[#171321]">
-      {/* Website Header - Common on all website pages */}
       <Header />
 
-      {/* Main Page Content */}
       <main className="flex-1">
         {children}
       </main>
 
-      {/* Website Footer - Common on all website pages */}
       <Footer />
     </div>
   );
