@@ -82,7 +82,7 @@ export default function AboutHero() {
           {/* Social Links */}
           <div className="mt-8 flex flex-wrap items-center gap-6">
             <a
-              href="https://instagram.com/vkcreations018"
+              href="https://instagram.com/cre8ive.coders"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm font-semibold text-gray-600 transition hover:text-[#7900D8]"
