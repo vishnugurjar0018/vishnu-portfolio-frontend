@@ -235,7 +235,7 @@ export default function AdminLoginPage() {
           <div className="mb-10 flex justify-center lg:hidden">
             <div className="relative h-16 w-56">
               <Image
-                src="/images/Cre8ive.png"
+                src="/images/Cre8ive2.png"
                 alt="Cre8ive Coders Logo"
                 fill
                 priority
