@@ -148,7 +148,7 @@ export default function Sidebar({ isOpen, onClose }) {
             onClick={onClose}
           >
             <Image
-              src="/images/Logo.png"
+              src="/images/Cre8ive2.png"
               alt="VK Creations"
               width={180}
               height={70}

@@ -166,7 +166,7 @@ export default function AdminLoginPage() {
           <div className="relative z-10">
             <div className="relative h-20 w-64">
               <Image
-                src="/images/Cre8ive.png"
+                src="/images/Cre8ive2.png"
                 alt="Cre8ive Coders Logo"
                 fill
                 priority
